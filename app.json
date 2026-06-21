@@ -1,0 +1,71 @@
+{
+  "expo": {
+    "name": "MedicineTracker",
+    "slug": "medicinetracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2196F3"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.medapp.ads"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2196F3"
+      },
+      "package": "com.medapp.ads",
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "WAKE_LOCK",
+        "POST_NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM",
+        "USE_EXACT_ALARM",
+        "USE_FULL_SCREEN_INTENT"
+      ]
+    },
+    "plugins": [
+      "expo-dev-client",
+      "./plugins/withLockScreen",
+      "./plugins/withGradleVersion",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#2196F3",
+          "sounds": [
+            "./assets/sounds/mixkit_urgent_simple_tone_loop_2976.wav",
+            "./assets/sounds/mixkit_magic_notification_ring_2344.wav",
+            "./assets/sounds/mixkit_on_hold_ringtone_1361.wav",
+            "./assets/sounds/mixkit_marimba_waiting_ringtone_1360.wav",
+            "./assets/sounds/mixkit_signal_alert_771.wav",
+            "./assets/sounds/mixkit_marimba_ringtone_1359.wav",
+            "./assets/sounds/mixkit_waiting_ringtone_1354.wav"
+          ]
+        }
+      ],
+      "expo-sqlite",
+      "expo-font"
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    },
+    "owner": "",
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "url": ""
+    }
+  }
+}
